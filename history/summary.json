@@ -4,17 +4,17 @@
     "url": "https://muenchner-furs.de",
     "icon": "https://icons.duckduckgo.com/ip3/muenchner-furs.de.ico",
     "slug": "muenchner-furs-de",
-    "status": "down",
-    "uptime": "98.39%",
-    "uptimeDay": "98.69%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "97.48%",
-    "time": 2729,
-    "timeDay": 1436,
-    "timeWeek": 1990,
-    "timeMonth": 2062,
-    "timeYear": 2749,
+    "status": "up",
+    "uptime": "98.38%",
+    "uptimeDay": "98.07%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.91%",
+    "uptimeYear": "97.47%",
+    "time": 2742,
+    "timeDay": 3196,
+    "timeWeek": 2739,
+    "timeMonth": 2277,
+    "timeYear": 2766,
     "dailyMinutesDown": {
       "2025-12-28": 10,
       "2026-01-04": 531,
@@ -59,7 +59,7 @@
       "2026-11-04": 92,
       "2026-11-20": 5,
       "2026-11-25": 6,
-      "2026-12-07": 19
+      "2026-12-07": 27
     }
   },
   {
@@ -67,16 +67,16 @@
     "url": "https://reg.muenchner-furs.de",
     "icon": "https://icons.duckduckgo.com/ip3/reg.muenchner-furs.de.ico",
     "slug": "eventanmeldung-pretix",
-    "status": "down",
+    "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.36%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.82%",
-    "time": 1385,
-    "timeDay": 787,
-    "timeWeek": 1014,
-    "timeMonth": 1113,
+    "time": 1384,
+    "timeDay": 940,
+    "timeWeek": 1040,
+    "timeMonth": 1117,
     "timeYear": 1331,
     "dailyMinutesDown": {
       "2026-01-04": 531,
@@ -91,7 +91,7 @@
       "2026-09-17": 8,
       "2026-10-25": 20,
       "2026-11-07": 7,
-      "2026-12-07": 0
+      "2026-12-07": 9
     }
   },
   {
@@ -136,16 +136,16 @@
     "url": "https://donaufurs.de",
     "icon": "https://icons.duckduckgo.com/ip3/donaufurs.de.ico",
     "slug": "donaufurs-de",
-    "status": "down",
+    "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.37%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.83%",
-    "time": 924,
-    "timeDay": 580,
-    "timeWeek": 737,
-    "timeMonth": 924,
+    "time": 923,
+    "timeDay": 584,
+    "timeWeek": 721,
+    "timeMonth": 914,
     "timeYear": 868,
     "dailyMinutesDown": {
       "2026-01-04": 531,
@@ -159,7 +159,7 @@
       "2026-09-17": 27,
       "2026-10-25": 11,
       "2026-11-07": 6,
-      "2026-12-07": 0
+      "2026-12-07": 9
     }
   }
 ]

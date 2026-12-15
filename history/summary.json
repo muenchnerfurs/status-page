@@ -100,17 +100,17 @@
     "url": "https://furvaria.de",
     "icon": "https://icons.duckduckgo.com/ip3/furvaria.de.ico",
     "slug": "furvaria-de",
-    "status": "up",
+    "status": "down",
     "uptime": "94.44%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.39%",
-    "time": 1915,
-    "timeDay": 2341,
-    "timeWeek": 2114,
-    "timeMonth": 2157,
-    "timeYear": 2037,
+    "time": 1914,
+    "timeDay": 1535,
+    "timeWeek": 1941,
+    "timeMonth": 2114,
+    "timeYear": 2033,
     "dailyMinutesDown": {
       "2026-01-04": 540,
       "2026-01-15": 17,
@@ -129,7 +129,8 @@
       "2026-10-22": 394,
       "2026-10-21": 668,
       "2026-10-25": 20,
-      "2026-12-07": 18
+      "2026-12-07": 18,
+      "2026-12-15": 0
     }
   },
   {

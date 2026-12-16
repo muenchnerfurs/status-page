@@ -4,17 +4,17 @@
     "url": "https://muenchner-furs.de",
     "icon": "https://icons.duckduckgo.com/ip3/muenchner-furs.de.ico",
     "slug": "muenchner-furs-de",
-    "status": "down",
+    "status": "up",
     "uptime": "98.41%",
-    "uptimeDay": "98.68%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.85%",
+    "uptimeDay": "98.26%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.83%",
     "uptimeYear": "97.47%",
-    "time": 2723,
-    "timeDay": 1371,
-    "timeWeek": 1915,
+    "time": 2720,
+    "timeDay": 1490,
+    "timeWeek": 1934,
     "timeMonth": 2213,
-    "timeYear": 2745,
+    "timeYear": 2744,
     "dailyMinutesDown": {
       "2025-12-28": 10,
       "2026-01-04": 531,
@@ -61,7 +61,7 @@
       "2026-11-25": 6,
       "2026-12-07": 27,
       "2026-12-14": 8,
-      "2026-12-16": 19
+      "2026-12-16": 25
     }
   },
   {
